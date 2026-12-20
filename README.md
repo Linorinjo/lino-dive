@@ -14,8 +14,8 @@
 </p>
 
 Lino Dive is a free, open-source voice control for Windows – an open alternative to ChatGPT Skydive
-for Windows, which also works for personal plans in the EU (Skydive is Mac-only for now and not available on
-personal plans in the EEA, UK and Switzerland). It uses **your own Claude plan** through
+for Windows, which also works for personal plans in the EU (Skydive isn't available on personal plans in the
+EEA, UK and Switzerland). It uses **your own Claude plan** through
 [Claude Code](https://code.claude.com/docs), the official command-line app from Anthropic. No API key, no extra costs.
 
 Why I built it: every similar tool I tried wanted an API key and charged per request on top of the plan I already pay
