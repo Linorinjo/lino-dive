@@ -1,0 +1,33 @@
+name: Bug report
+description: Something doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you say or do, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error text
+      description: Click "Copy error for AI" in the installer or in Lino Dive (Activity tab) and paste it here.
+      render: text
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: Windows 11 23H2
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Installing
+        - Starting Lino Dive
+        - Speaking / speech recognition
+        - Claude doing the task
+        - Uninstalling
+        - Something else

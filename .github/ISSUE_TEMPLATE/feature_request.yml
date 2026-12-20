@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest something new
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Lino Dive to do?
+    validations:
+      required: true

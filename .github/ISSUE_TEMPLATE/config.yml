@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask an AI first
+    url: https://github.com/Linorinjo/lino-dive#problems
+    about: Most install problems can be solved by pasting the "Copy error for AI" text into ChatGPT, Claude or Gemini.
