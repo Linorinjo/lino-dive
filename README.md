@@ -17,6 +17,9 @@ Lino Dive is a free, open-source voice control for Windows – an open alternati
 that also works in the EU, where Skydive isn't available. It uses **your own Claude plan** through
 [Claude Code](https://code.claude.com/docs), the official command-line app from Anthropic. No API key, no extra costs.
 
+Why I built it: every similar tool I tried wanted an API key and charged per request on top of the plan I already pay
+for. Lino Dive runs on the Claude Pro or Max subscription you already have.
+
 Instead of sending screenshots back and forth, it reads the buttons and fields of the window in front through the
 Windows accessibility interface and gives Claude a numbered list. Claude answers with "click 3", and that is done
 in milliseconds. Simple commands like *"turn it up"* or *"open Spotify"* don't even need Claude.
