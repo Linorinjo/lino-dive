@@ -13,7 +13,8 @@
   <img src="assets/demo.gif" width="800" alt="Demo: saying 'turn it up', 'open Chrome and search YouTube for lofi music' and 'play the first video'">
 </p>
 
-Lino Dive is a free, open-source voice control for Windows. It uses **your own Claude plan** through
+Lino Dive is a free, open-source voice control for Windows – an open alternative to ChatGPT Skydive
+that also works in the EU, where Skydive isn't available. It uses **your own Claude plan** through
 [Claude Code](https://code.claude.com/docs), the official command-line app from Anthropic. No API key, no extra costs.
 
 Instead of sending screenshots back and forth, it reads the buttons and fields of the window in front through the
